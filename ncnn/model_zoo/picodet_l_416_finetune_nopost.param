@@ -1,0 +1,667 @@
+7767517
+665 967
+Input            image                    0 1 image
+MemoryData       p2o.helper.constant.1    0 1 p2o.helper.constant.1 0=1
+Split            splitncnn_0              1 94 p2o.helper.constant.1 p2o.helper.constant.1_splitncnn_0 p2o.helper.constant.1_splitncnn_1 p2o.helper.constant.1_splitncnn_2 p2o.helper.constant.1_splitncnn_3 p2o.helper.constant.1_splitncnn_4 p2o.helper.constant.1_splitncnn_5 p2o.helper.constant.1_splitncnn_6 p2o.helper.constant.1_splitncnn_7 p2o.helper.constant.1_splitncnn_8 p2o.helper.constant.1_splitncnn_9 p2o.helper.constant.1_splitncnn_10 p2o.helper.constant.1_splitncnn_11 p2o.helper.constant.1_splitncnn_12 p2o.helper.constant.1_splitncnn_13 p2o.helper.constant.1_splitncnn_14 p2o.helper.constant.1_splitncnn_15 p2o.helper.constant.1_splitncnn_16 p2o.helper.constant.1_splitncnn_17 p2o.helper.constant.1_splitncnn_18 p2o.helper.constant.1_splitncnn_19 p2o.helper.constant.1_splitncnn_20 p2o.helper.constant.1_splitncnn_21 p2o.helper.constant.1_splitncnn_22 p2o.helper.constant.1_splitncnn_23 p2o.helper.constant.1_splitncnn_24 p2o.helper.constant.1_splitncnn_25 p2o.helper.constant.1_splitncnn_26 p2o.helper.constant.1_splitncnn_27 p2o.helper.constant.1_splitncnn_28 p2o.helper.constant.1_splitncnn_29 p2o.helper.constant.1_splitncnn_30 p2o.helper.constant.1_splitncnn_31 p2o.helper.constant.1_splitncnn_32 p2o.helper.constant.1_splitncnn_33 p2o.helper.constant.1_splitncnn_34 p2o.helper.constant.1_splitncnn_35 p2o.helper.constant.1_splitncnn_36 p2o.helper.constant.1_splitncnn_37 p2o.helper.constant.1_splitncnn_38 p2o.helper.constant.1_splitncnn_39 p2o.helper.constant.1_splitncnn_40 p2o.helper.constant.1_splitncnn_41 p2o.helper.constant.1_splitncnn_42 p2o.helper.constant.1_splitncnn_43 p2o.helper.constant.1_splitncnn_44 p2o.helper.constant.1_splitncnn_45 p2o.helper.constant.1_splitncnn_46 p2o.helper.constant.1_splitncnn_47 p2o.helper.constant.1_splitncnn_48 p2o.helper.constant.1_splitncnn_49 p2o.helper.constant.1_splitncnn_50 p2o.helper.constant.1_splitncnn_51 p2o.helper.constant.1_splitncnn_52 p2o.helper.constant.1_splitncnn_53 p2o.helper.constant.1_splitncnn_54 p2o.helper.constant.1_splitncnn_55 p2o.helper.constant.1_splitncnn_56 p2o.helper.constant.1_splitncnn_57 p2o.helper.constant.1_splitncnn_58 p2o.helper.constant.1_splitncnn_59 p2o.helper.constant.1_splitncnn_60 p2o.helper.constant.1_splitncnn_61 p2o.helper.constant.1_splitncnn_62 p2o.helper.constant.1_splitncnn_63 p2o.helper.constant.1_splitncnn_64 p2o.helper.constant.1_splitncnn_65 p2o.helper.constant.1_splitncnn_66 p2o.helper.constant.1_splitncnn_67 p2o.helper.constant.1_splitncnn_68 p2o.helper.constant.1_splitncnn_69 p2o.helper.constant.1_splitncnn_70 p2o.helper.constant.1_splitncnn_71 p2o.helper.constant.1_splitncnn_72 p2o.helper.constant.1_splitncnn_73 p2o.helper.constant.1_splitncnn_74 p2o.helper.constant.1_splitncnn_75 p2o.helper.constant.1_splitncnn_76 p2o.helper.constant.1_splitncnn_77 p2o.helper.constant.1_splitncnn_78 p2o.helper.constant.1_splitncnn_79 p2o.helper.constant.1_splitncnn_80 p2o.helper.constant.1_splitncnn_81 p2o.helper.constant.1_splitncnn_82 p2o.helper.constant.1_splitncnn_83 p2o.helper.constant.1_splitncnn_84 p2o.helper.constant.1_splitncnn_85 p2o.helper.constant.1_splitncnn_86 p2o.helper.constant.1_splitncnn_87 p2o.helper.constant.1_splitncnn_88 p2o.helper.constant.1_splitncnn_89 p2o.helper.constant.1_splitncnn_90 p2o.helper.constant.1_splitncnn_91 p2o.helper.constant.1_splitncnn_92 p2o.helper.constant.1_splitncnn_93
+MemoryData       p2o.helper.constant.2    0 1 p2o.helper.constant.2 0=1
+Split            splitncnn_1              1 94 p2o.helper.constant.2 p2o.helper.constant.2_splitncnn_0 p2o.helper.constant.2_splitncnn_1 p2o.helper.constant.2_splitncnn_2 p2o.helper.constant.2_splitncnn_3 p2o.helper.constant.2_splitncnn_4 p2o.helper.constant.2_splitncnn_5 p2o.helper.constant.2_splitncnn_6 p2o.helper.constant.2_splitncnn_7 p2o.helper.constant.2_splitncnn_8 p2o.helper.constant.2_splitncnn_9 p2o.helper.constant.2_splitncnn_10 p2o.helper.constant.2_splitncnn_11 p2o.helper.constant.2_splitncnn_12 p2o.helper.constant.2_splitncnn_13 p2o.helper.constant.2_splitncnn_14 p2o.helper.constant.2_splitncnn_15 p2o.helper.constant.2_splitncnn_16 p2o.helper.constant.2_splitncnn_17 p2o.helper.constant.2_splitncnn_18 p2o.helper.constant.2_splitncnn_19 p2o.helper.constant.2_splitncnn_20 p2o.helper.constant.2_splitncnn_21 p2o.helper.constant.2_splitncnn_22 p2o.helper.constant.2_splitncnn_23 p2o.helper.constant.2_splitncnn_24 p2o.helper.constant.2_splitncnn_25 p2o.helper.constant.2_splitncnn_26 p2o.helper.constant.2_splitncnn_27 p2o.helper.constant.2_splitncnn_28 p2o.helper.constant.2_splitncnn_29 p2o.helper.constant.2_splitncnn_30 p2o.helper.constant.2_splitncnn_31 p2o.helper.constant.2_splitncnn_32 p2o.helper.constant.2_splitncnn_33 p2o.helper.constant.2_splitncnn_34 p2o.helper.constant.2_splitncnn_35 p2o.helper.constant.2_splitncnn_36 p2o.helper.constant.2_splitncnn_37 p2o.helper.constant.2_splitncnn_38 p2o.helper.constant.2_splitncnn_39 p2o.helper.constant.2_splitncnn_40 p2o.helper.constant.2_splitncnn_41 p2o.helper.constant.2_splitncnn_42 p2o.helper.constant.2_splitncnn_43 p2o.helper.constant.2_splitncnn_44 p2o.helper.constant.2_splitncnn_45 p2o.helper.constant.2_splitncnn_46 p2o.helper.constant.2_splitncnn_47 p2o.helper.constant.2_splitncnn_48 p2o.helper.constant.2_splitncnn_49 p2o.helper.constant.2_splitncnn_50 p2o.helper.constant.2_splitncnn_51 p2o.helper.constant.2_splitncnn_52 p2o.helper.constant.2_splitncnn_53 p2o.helper.constant.2_splitncnn_54 p2o.helper.constant.2_splitncnn_55 p2o.helper.constant.2_splitncnn_56 p2o.helper.constant.2_splitncnn_57 p2o.helper.constant.2_splitncnn_58 p2o.helper.constant.2_splitncnn_59 p2o.helper.constant.2_splitncnn_60 p2o.helper.constant.2_splitncnn_61 p2o.helper.constant.2_splitncnn_62 p2o.helper.constant.2_splitncnn_63 p2o.helper.constant.2_splitncnn_64 p2o.helper.constant.2_splitncnn_65 p2o.helper.constant.2_splitncnn_66 p2o.helper.constant.2_splitncnn_67 p2o.helper.constant.2_splitncnn_68 p2o.helper.constant.2_splitncnn_69 p2o.helper.constant.2_splitncnn_70 p2o.helper.constant.2_splitncnn_71 p2o.helper.constant.2_splitncnn_72 p2o.helper.constant.2_splitncnn_73 p2o.helper.constant.2_splitncnn_74 p2o.helper.constant.2_splitncnn_75 p2o.helper.constant.2_splitncnn_76 p2o.helper.constant.2_splitncnn_77 p2o.helper.constant.2_splitncnn_78 p2o.helper.constant.2_splitncnn_79 p2o.helper.constant.2_splitncnn_80 p2o.helper.constant.2_splitncnn_81 p2o.helper.constant.2_splitncnn_82 p2o.helper.constant.2_splitncnn_83 p2o.helper.constant.2_splitncnn_84 p2o.helper.constant.2_splitncnn_85 p2o.helper.constant.2_splitncnn_86 p2o.helper.constant.2_splitncnn_87 p2o.helper.constant.2_splitncnn_88 p2o.helper.constant.2_splitncnn_89 p2o.helper.constant.2_splitncnn_90 p2o.helper.constant.2_splitncnn_91 p2o.helper.constant.2_splitncnn_92 p2o.helper.constant.2_splitncnn_93
+Convolution      p2o.Conv.0               1 1 image conv2d_0.tmp_0 0=32 1=3 11=3 2=1 12=1 3=2 13=2 4=1 14=1 15=1 16=1 5=1 6=864
+Split            splitncnn_2              1 2 conv2d_0.tmp_0 conv2d_0.tmp_0_splitncnn_0 conv2d_0.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.2                2 1 conv2d_0.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_93 p2o.Add.3 0=0
+Clip             p2o.Clip.0               1 1 p2o.Add.3 p2o.Clip.1 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.0                2 1 conv2d_0.tmp_0_splitncnn_0 p2o.Clip.1 p2o.Mul.1 0=2
+BinaryOp         p2o.Div.0                2 1 p2o.Mul.1 p2o.helper.constant.1_splitncnn_93 hardswish_0.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.1               1 1 hardswish_0.tmp_0 depthwise_conv2d_0.tmp_0 0=32 1=3 11=3 2=1 12=1 3=1 13=1 4=1 14=1 15=1 16=1 5=1 6=288 7=32
+Split            splitncnn_3              1 2 depthwise_conv2d_0.tmp_0 depthwise_conv2d_0.tmp_0_splitncnn_0 depthwise_conv2d_0.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.6                2 1 depthwise_conv2d_0.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_92 p2o.Add.7 0=0
+Clip             p2o.Clip.2               1 1 p2o.Add.7 p2o.Clip.3 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.2                2 1 depthwise_conv2d_0.tmp_0_splitncnn_0 p2o.Clip.3 p2o.Mul.3 0=2
+BinaryOp         p2o.Div.1                2 1 p2o.Mul.3 p2o.helper.constant.1_splitncnn_92 hardswish_1.tmp_0 0=3
+Convolution      p2o.Conv.2               1 1 hardswish_1.tmp_0 conv2d_1.tmp_0 0=64 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=2048
+Split            splitncnn_4              1 2 conv2d_1.tmp_0 conv2d_1.tmp_0_splitncnn_0 conv2d_1.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.10               2 1 conv2d_1.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_91 p2o.Add.11 0=0
+Clip             p2o.Clip.4               1 1 p2o.Add.11 p2o.Clip.5 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.4                2 1 conv2d_1.tmp_0_splitncnn_0 p2o.Clip.5 p2o.Mul.5 0=2
+BinaryOp         p2o.Div.2                2 1 p2o.Mul.5 p2o.helper.constant.1_splitncnn_91 hardswish_2.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.3               1 1 hardswish_2.tmp_0 depthwise_conv2d_1.tmp_0 0=64 1=3 11=3 2=1 12=1 3=2 13=2 4=1 14=1 15=1 16=1 5=1 6=576 7=64
+Split            splitncnn_5              1 2 depthwise_conv2d_1.tmp_0 depthwise_conv2d_1.tmp_0_splitncnn_0 depthwise_conv2d_1.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.14               2 1 depthwise_conv2d_1.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_90 p2o.Add.15 0=0
+Clip             p2o.Clip.6               1 1 p2o.Add.15 p2o.Clip.7 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.6                2 1 depthwise_conv2d_1.tmp_0_splitncnn_0 p2o.Clip.7 p2o.Mul.7 0=2
+BinaryOp         p2o.Div.3                2 1 p2o.Mul.7 p2o.helper.constant.1_splitncnn_90 hardswish_3.tmp_0 0=3
+Convolution      p2o.Conv.4               1 1 hardswish_3.tmp_0 conv2d_2.tmp_0 0=128 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=8192
+Split            splitncnn_6              1 2 conv2d_2.tmp_0 conv2d_2.tmp_0_splitncnn_0 conv2d_2.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.18               2 1 conv2d_2.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_89 p2o.Add.19 0=0
+Clip             p2o.Clip.8               1 1 p2o.Add.19 p2o.Clip.9 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.8                2 1 conv2d_2.tmp_0_splitncnn_0 p2o.Clip.9 p2o.Mul.9 0=2
+BinaryOp         p2o.Div.4                2 1 p2o.Mul.9 p2o.helper.constant.1_splitncnn_89 hardswish_4.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.5               1 1 hardswish_4.tmp_0 depthwise_conv2d_2.tmp_0 0=128 1=3 11=3 2=1 12=1 3=1 13=1 4=1 14=1 15=1 16=1 5=1 6=1152 7=128
+Split            splitncnn_7              1 2 depthwise_conv2d_2.tmp_0 depthwise_conv2d_2.tmp_0_splitncnn_0 depthwise_conv2d_2.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.22               2 1 depthwise_conv2d_2.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_88 p2o.Add.23 0=0
+Clip             p2o.Clip.10              1 1 p2o.Add.23 p2o.Clip.11 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.10               2 1 depthwise_conv2d_2.tmp_0_splitncnn_0 p2o.Clip.11 p2o.Mul.11 0=2
+BinaryOp         p2o.Div.5                2 1 p2o.Mul.11 p2o.helper.constant.1_splitncnn_88 hardswish_5.tmp_0 0=3
+Convolution      p2o.Conv.6               1 1 hardswish_5.tmp_0 conv2d_3.tmp_0 0=128 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=16384
+Split            splitncnn_8              1 2 conv2d_3.tmp_0 conv2d_3.tmp_0_splitncnn_0 conv2d_3.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.26               2 1 conv2d_3.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_87 p2o.Add.27 0=0
+Clip             p2o.Clip.12              1 1 p2o.Add.27 p2o.Clip.13 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.12               2 1 conv2d_3.tmp_0_splitncnn_0 p2o.Clip.13 p2o.Mul.13 0=2
+BinaryOp         p2o.Div.6                2 1 p2o.Mul.13 p2o.helper.constant.1_splitncnn_87 hardswish_6.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.7               1 1 hardswish_6.tmp_0 depthwise_conv2d_3.tmp_0 0=128 1=3 11=3 2=1 12=1 3=2 13=2 4=1 14=1 15=1 16=1 5=1 6=1152 7=128
+Split            splitncnn_9              1 2 depthwise_conv2d_3.tmp_0 depthwise_conv2d_3.tmp_0_splitncnn_0 depthwise_conv2d_3.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.30               2 1 depthwise_conv2d_3.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_86 p2o.Add.31 0=0
+Clip             p2o.Clip.14              1 1 p2o.Add.31 p2o.Clip.15 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.14               2 1 depthwise_conv2d_3.tmp_0_splitncnn_0 p2o.Clip.15 p2o.Mul.15 0=2
+BinaryOp         p2o.Div.7                2 1 p2o.Mul.15 p2o.helper.constant.1_splitncnn_86 hardswish_7.tmp_0 0=3
+Convolution      p2o.Conv.8               1 1 hardswish_7.tmp_0 conv2d_4.tmp_0 0=256 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=32768
+Split            splitncnn_10             1 2 conv2d_4.tmp_0 conv2d_4.tmp_0_splitncnn_0 conv2d_4.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.34               2 1 conv2d_4.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_85 p2o.Add.35 0=0
+Clip             p2o.Clip.16              1 1 p2o.Add.35 p2o.Clip.17 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.16               2 1 conv2d_4.tmp_0_splitncnn_0 p2o.Clip.17 p2o.Mul.17 0=2
+BinaryOp         p2o.Div.8                2 1 p2o.Mul.17 p2o.helper.constant.1_splitncnn_85 hardswish_8.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.9               1 1 hardswish_8.tmp_0 depthwise_conv2d_4.tmp_0 0=256 1=3 11=3 2=1 12=1 3=1 13=1 4=1 14=1 15=1 16=1 5=1 6=2304 7=256
+Split            splitncnn_11             1 2 depthwise_conv2d_4.tmp_0 depthwise_conv2d_4.tmp_0_splitncnn_0 depthwise_conv2d_4.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.38               2 1 depthwise_conv2d_4.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_84 p2o.Add.39 0=0
+Clip             p2o.Clip.18              1 1 p2o.Add.39 p2o.Clip.19 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.18               2 1 depthwise_conv2d_4.tmp_0_splitncnn_0 p2o.Clip.19 p2o.Mul.19 0=2
+BinaryOp         p2o.Div.9                2 1 p2o.Mul.19 p2o.helper.constant.1_splitncnn_84 hardswish_9.tmp_0 0=3
+Convolution      p2o.Conv.10              1 1 hardswish_9.tmp_0 conv2d_5.tmp_0 0=256 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=65536
+Split            splitncnn_12             1 2 conv2d_5.tmp_0 conv2d_5.tmp_0_splitncnn_0 conv2d_5.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.42               2 1 conv2d_5.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_83 p2o.Add.43 0=0
+Clip             p2o.Clip.20              1 1 p2o.Add.43 p2o.Clip.21 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.20               2 1 conv2d_5.tmp_0_splitncnn_0 p2o.Clip.21 p2o.Mul.21 0=2
+BinaryOp         p2o.Div.10               2 1 p2o.Mul.21 p2o.helper.constant.1_splitncnn_83 hardswish_10.tmp_0 0=3
+Split            splitncnn_13             1 2 hardswish_10.tmp_0 hardswish_10.tmp_0_splitncnn_0 hardswish_10.tmp_0_splitncnn_1
+ConvolutionDepthWise p2o.Conv.11              1 1 hardswish_10.tmp_0_splitncnn_1 depthwise_conv2d_5.tmp_0 0=256 1=3 11=3 2=1 12=1 3=2 13=2 4=1 14=1 15=1 16=1 5=1 6=2304 7=256
+Split            splitncnn_14             1 2 depthwise_conv2d_5.tmp_0 depthwise_conv2d_5.tmp_0_splitncnn_0 depthwise_conv2d_5.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.46               2 1 depthwise_conv2d_5.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_82 p2o.Add.47 0=0
+Clip             p2o.Clip.22              1 1 p2o.Add.47 p2o.Clip.23 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.22               2 1 depthwise_conv2d_5.tmp_0_splitncnn_0 p2o.Clip.23 p2o.Mul.23 0=2
+BinaryOp         p2o.Div.11               2 1 p2o.Mul.23 p2o.helper.constant.1_splitncnn_82 hardswish_11.tmp_0 0=3
+Convolution      p2o.Conv.12              1 1 hardswish_11.tmp_0 conv2d_6.tmp_0 0=512 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=131072
+Split            splitncnn_15             1 2 conv2d_6.tmp_0 conv2d_6.tmp_0_splitncnn_0 conv2d_6.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.50               2 1 conv2d_6.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_81 p2o.Add.51 0=0
+Clip             p2o.Clip.24              1 1 p2o.Add.51 p2o.Clip.25 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.24               2 1 conv2d_6.tmp_0_splitncnn_0 p2o.Clip.25 p2o.Mul.25 0=2
+BinaryOp         p2o.Div.12               2 1 p2o.Mul.25 p2o.helper.constant.1_splitncnn_81 hardswish_12.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.13              1 1 hardswish_12.tmp_0 depthwise_conv2d_6.tmp_0 0=512 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=12800 7=512
+Split            splitncnn_16             1 2 depthwise_conv2d_6.tmp_0 depthwise_conv2d_6.tmp_0_splitncnn_0 depthwise_conv2d_6.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.54               2 1 depthwise_conv2d_6.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_80 p2o.Add.55 0=0
+Clip             p2o.Clip.26              1 1 p2o.Add.55 p2o.Clip.27 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.26               2 1 depthwise_conv2d_6.tmp_0_splitncnn_0 p2o.Clip.27 p2o.Mul.27 0=2
+BinaryOp         p2o.Div.13               2 1 p2o.Mul.27 p2o.helper.constant.1_splitncnn_80 hardswish_13.tmp_0 0=3
+Convolution      p2o.Conv.14              1 1 hardswish_13.tmp_0 conv2d_7.tmp_0 0=512 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=262144
+Split            splitncnn_17             1 2 conv2d_7.tmp_0 conv2d_7.tmp_0_splitncnn_0 conv2d_7.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.58               2 1 conv2d_7.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_79 p2o.Add.59 0=0
+Clip             p2o.Clip.28              1 1 p2o.Add.59 p2o.Clip.29 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.28               2 1 conv2d_7.tmp_0_splitncnn_0 p2o.Clip.29 p2o.Mul.29 0=2
+BinaryOp         p2o.Div.14               2 1 p2o.Mul.29 p2o.helper.constant.1_splitncnn_79 hardswish_14.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.15              1 1 hardswish_14.tmp_0 depthwise_conv2d_7.tmp_0 0=512 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=12800 7=512
+Split            splitncnn_18             1 2 depthwise_conv2d_7.tmp_0 depthwise_conv2d_7.tmp_0_splitncnn_0 depthwise_conv2d_7.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.62               2 1 depthwise_conv2d_7.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_78 p2o.Add.63 0=0
+Clip             p2o.Clip.30              1 1 p2o.Add.63 p2o.Clip.31 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.30               2 1 depthwise_conv2d_7.tmp_0_splitncnn_0 p2o.Clip.31 p2o.Mul.31 0=2
+BinaryOp         p2o.Div.15               2 1 p2o.Mul.31 p2o.helper.constant.1_splitncnn_78 hardswish_15.tmp_0 0=3
+Convolution      p2o.Conv.16              1 1 hardswish_15.tmp_0 conv2d_8.tmp_0 0=512 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=262144
+Split            splitncnn_19             1 2 conv2d_8.tmp_0 conv2d_8.tmp_0_splitncnn_0 conv2d_8.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.66               2 1 conv2d_8.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_77 p2o.Add.67 0=0
+Clip             p2o.Clip.32              1 1 p2o.Add.67 p2o.Clip.33 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.32               2 1 conv2d_8.tmp_0_splitncnn_0 p2o.Clip.33 p2o.Mul.33 0=2
+BinaryOp         p2o.Div.16               2 1 p2o.Mul.33 p2o.helper.constant.1_splitncnn_77 hardswish_16.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.17              1 1 hardswish_16.tmp_0 depthwise_conv2d_8.tmp_0 0=512 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=12800 7=512
+Split            splitncnn_20             1 2 depthwise_conv2d_8.tmp_0 depthwise_conv2d_8.tmp_0_splitncnn_0 depthwise_conv2d_8.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.70               2 1 depthwise_conv2d_8.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_76 p2o.Add.71 0=0
+Clip             p2o.Clip.34              1 1 p2o.Add.71 p2o.Clip.35 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.34               2 1 depthwise_conv2d_8.tmp_0_splitncnn_0 p2o.Clip.35 p2o.Mul.35 0=2
+BinaryOp         p2o.Div.17               2 1 p2o.Mul.35 p2o.helper.constant.1_splitncnn_76 hardswish_17.tmp_0 0=3
+Convolution      p2o.Conv.18              1 1 hardswish_17.tmp_0 conv2d_9.tmp_0 0=512 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=262144
+Split            splitncnn_21             1 2 conv2d_9.tmp_0 conv2d_9.tmp_0_splitncnn_0 conv2d_9.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.74               2 1 conv2d_9.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_75 p2o.Add.75 0=0
+Clip             p2o.Clip.36              1 1 p2o.Add.75 p2o.Clip.37 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.36               2 1 conv2d_9.tmp_0_splitncnn_0 p2o.Clip.37 p2o.Mul.37 0=2
+BinaryOp         p2o.Div.18               2 1 p2o.Mul.37 p2o.helper.constant.1_splitncnn_75 hardswish_18.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.19              1 1 hardswish_18.tmp_0 depthwise_conv2d_9.tmp_0 0=512 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=12800 7=512
+Split            splitncnn_22             1 2 depthwise_conv2d_9.tmp_0 depthwise_conv2d_9.tmp_0_splitncnn_0 depthwise_conv2d_9.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.78               2 1 depthwise_conv2d_9.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_74 p2o.Add.79 0=0
+Clip             p2o.Clip.38              1 1 p2o.Add.79 p2o.Clip.39 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.38               2 1 depthwise_conv2d_9.tmp_0_splitncnn_0 p2o.Clip.39 p2o.Mul.39 0=2
+BinaryOp         p2o.Div.19               2 1 p2o.Mul.39 p2o.helper.constant.1_splitncnn_74 hardswish_19.tmp_0 0=3
+Convolution      p2o.Conv.20              1 1 hardswish_19.tmp_0 conv2d_10.tmp_0 0=512 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=262144
+Split            splitncnn_23             1 2 conv2d_10.tmp_0 conv2d_10.tmp_0_splitncnn_0 conv2d_10.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.82               2 1 conv2d_10.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_73 p2o.Add.83 0=0
+Clip             p2o.Clip.40              1 1 p2o.Add.83 p2o.Clip.41 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.40               2 1 conv2d_10.tmp_0_splitncnn_0 p2o.Clip.41 p2o.Mul.41 0=2
+BinaryOp         p2o.Div.20               2 1 p2o.Mul.41 p2o.helper.constant.1_splitncnn_73 hardswish_20.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.21              1 1 hardswish_20.tmp_0 depthwise_conv2d_10.tmp_0 0=512 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=12800 7=512
+Split            splitncnn_24             1 2 depthwise_conv2d_10.tmp_0 depthwise_conv2d_10.tmp_0_splitncnn_0 depthwise_conv2d_10.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.86               2 1 depthwise_conv2d_10.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_72 p2o.Add.87 0=0
+Clip             p2o.Clip.42              1 1 p2o.Add.87 p2o.Clip.43 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.42               2 1 depthwise_conv2d_10.tmp_0_splitncnn_0 p2o.Clip.43 p2o.Mul.43 0=2
+BinaryOp         p2o.Div.21               2 1 p2o.Mul.43 p2o.helper.constant.1_splitncnn_72 hardswish_21.tmp_0 0=3
+Convolution      p2o.Conv.22              1 1 hardswish_21.tmp_0 conv2d_11.tmp_0 0=512 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=262144
+Split            splitncnn_25             1 2 conv2d_11.tmp_0 conv2d_11.tmp_0_splitncnn_0 conv2d_11.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.90               2 1 conv2d_11.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_71 p2o.Add.91 0=0
+Clip             p2o.Clip.44              1 1 p2o.Add.91 p2o.Clip.45 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.44               2 1 conv2d_11.tmp_0_splitncnn_0 p2o.Clip.45 p2o.Mul.45 0=2
+BinaryOp         p2o.Div.22               2 1 p2o.Mul.45 p2o.helper.constant.1_splitncnn_71 hardswish_22.tmp_0 0=3
+Split            splitncnn_26             1 2 hardswish_22.tmp_0 hardswish_22.tmp_0_splitncnn_0 hardswish_22.tmp_0_splitncnn_1
+ConvolutionDepthWise p2o.Conv.23              1 1 hardswish_22.tmp_0_splitncnn_1 depthwise_conv2d_11.tmp_0 0=512 1=5 11=5 2=1 12=1 3=2 13=2 4=2 14=2 15=2 16=2 5=1 6=12800 7=512
+Split            splitncnn_27             1 2 depthwise_conv2d_11.tmp_0 depthwise_conv2d_11.tmp_0_splitncnn_0 depthwise_conv2d_11.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.94               2 1 depthwise_conv2d_11.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_70 p2o.Add.95 0=0
+Clip             p2o.Clip.46              1 1 p2o.Add.95 p2o.Clip.47 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.46               2 1 depthwise_conv2d_11.tmp_0_splitncnn_0 p2o.Clip.47 p2o.Mul.47 0=2
+BinaryOp         p2o.Div.23               2 1 p2o.Mul.47 p2o.helper.constant.1_splitncnn_70 hardswish_23.tmp_0 0=3
+Split            splitncnn_28             1 2 hardswish_23.tmp_0 hardswish_23.tmp_0_splitncnn_0 hardswish_23.tmp_0_splitncnn_1
+Pooling          p2o.GlobalAveragePool.0  1 1 hardswish_23.tmp_0_splitncnn_1 p2o.GlobalAveragePool.1 0=1 4=1
+Convolution      p2o.Conv.24              1 1 p2o.GlobalAveragePool.1 conv2d_12.tmp_0 0=128 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=65536
+ReLU             p2o.Relu.0               1 1 conv2d_12.tmp_0 relu_0.tmp_0
+Convolution      p2o.Conv.25              1 1 relu_0.tmp_0 conv2d_13.tmp_0 0=512 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=65536
+HardSigmoid      p2o.HardSigmoid.0        1 1 conv2d_13.tmp_0 hardsigmoid_0.tmp_0 0=1.666667e-01 1=5.000000e-01
+BinaryOp         p2o.Mul.48               2 1 hardswish_23.tmp_0_splitncnn_0 hardsigmoid_0.tmp_0 p2o.Mul.49 0=2
+Convolution      p2o.Conv.26              1 1 p2o.Mul.49 conv2d_14.tmp_0 0=1024 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=524288
+Split            splitncnn_29             1 2 conv2d_14.tmp_0 conv2d_14.tmp_0_splitncnn_0 conv2d_14.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.102              2 1 conv2d_14.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_69 p2o.Add.103 0=0
+Clip             p2o.Clip.48              1 1 p2o.Add.103 p2o.Clip.49 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.50               2 1 conv2d_14.tmp_0_splitncnn_0 p2o.Clip.49 p2o.Mul.51 0=2
+BinaryOp         p2o.Div.24               2 1 p2o.Mul.51 p2o.helper.constant.1_splitncnn_69 hardswish_24.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.27              1 1 hardswish_24.tmp_0 depthwise_conv2d_12.tmp_0 0=1024 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=25600 7=1024
+Split            splitncnn_30             1 2 depthwise_conv2d_12.tmp_0 depthwise_conv2d_12.tmp_0_splitncnn_0 depthwise_conv2d_12.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.106              2 1 depthwise_conv2d_12.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_68 p2o.Add.107 0=0
+Clip             p2o.Clip.50              1 1 p2o.Add.107 p2o.Clip.51 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.52               2 1 depthwise_conv2d_12.tmp_0_splitncnn_0 p2o.Clip.51 p2o.Mul.53 0=2
+BinaryOp         p2o.Div.25               2 1 p2o.Mul.53 p2o.helper.constant.1_splitncnn_68 hardswish_25.tmp_0 0=3
+Split            splitncnn_31             1 2 hardswish_25.tmp_0 hardswish_25.tmp_0_splitncnn_0 hardswish_25.tmp_0_splitncnn_1
+Pooling          p2o.GlobalAveragePool.2  1 1 hardswish_25.tmp_0_splitncnn_1 p2o.GlobalAveragePool.3 0=1 4=1
+Convolution      p2o.Conv.28              1 1 p2o.GlobalAveragePool.3 conv2d_15.tmp_0 0=256 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=262144
+ReLU             p2o.Relu.1               1 1 conv2d_15.tmp_0 relu_1.tmp_0
+Convolution      p2o.Conv.29              1 1 relu_1.tmp_0 conv2d_16.tmp_0 0=1024 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=262144
+HardSigmoid      p2o.HardSigmoid.1        1 1 conv2d_16.tmp_0 hardsigmoid_1.tmp_0 0=1.666667e-01 1=5.000000e-01
+BinaryOp         p2o.Mul.54               2 1 hardswish_25.tmp_0_splitncnn_0 hardsigmoid_1.tmp_0 p2o.Mul.55 0=2
+Convolution      p2o.Conv.30              1 1 p2o.Mul.55 conv2d_17.tmp_0 0=1024 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=1048576
+Split            splitncnn_32             1 2 conv2d_17.tmp_0 conv2d_17.tmp_0_splitncnn_0 conv2d_17.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.114              2 1 conv2d_17.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_67 p2o.Add.115 0=0
+Clip             p2o.Clip.52              1 1 p2o.Add.115 p2o.Clip.53 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.56               2 1 conv2d_17.tmp_0_splitncnn_0 p2o.Clip.53 p2o.Mul.57 0=2
+BinaryOp         p2o.Div.26               2 1 p2o.Mul.57 p2o.helper.constant.1_splitncnn_67 hardswish_26.tmp_0 0=3
+Convolution      p2o.Conv.31              1 1 hardswish_10.tmp_0_splitncnn_0 conv2d_18.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=40960
+Split            splitncnn_33             1 2 conv2d_18.tmp_0 conv2d_18.tmp_0_splitncnn_0 conv2d_18.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.118              2 1 conv2d_18.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_66 p2o.Add.119 0=0
+Clip             p2o.Clip.54              1 1 p2o.Add.119 p2o.Clip.55 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.58               2 1 conv2d_18.tmp_0_splitncnn_0 p2o.Clip.55 p2o.Mul.59 0=2
+BinaryOp         p2o.Div.27               2 1 p2o.Mul.59 p2o.helper.constant.1_splitncnn_66 hardswish_27.tmp_0 0=3
+Convolution      p2o.Conv.32              1 1 hardswish_22.tmp_0_splitncnn_0 conv2d_19.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=81920
+Split            splitncnn_34             1 2 conv2d_19.tmp_0 conv2d_19.tmp_0_splitncnn_0 conv2d_19.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.122              2 1 conv2d_19.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_65 p2o.Add.123 0=0
+Clip             p2o.Clip.56              1 1 p2o.Add.123 p2o.Clip.57 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.60               2 1 conv2d_19.tmp_0_splitncnn_0 p2o.Clip.57 p2o.Mul.61 0=2
+BinaryOp         p2o.Div.28               2 1 p2o.Mul.61 p2o.helper.constant.1_splitncnn_65 hardswish_28.tmp_0 0=3
+Convolution      p2o.Conv.33              1 1 hardswish_26.tmp_0 conv2d_20.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=163840
+Split            splitncnn_35             1 2 conv2d_20.tmp_0 conv2d_20.tmp_0_splitncnn_0 conv2d_20.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.126              2 1 conv2d_20.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_64 p2o.Add.127 0=0
+Clip             p2o.Clip.58              1 1 p2o.Add.127 p2o.Clip.59 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.62               2 1 conv2d_20.tmp_0_splitncnn_0 p2o.Clip.59 p2o.Mul.63 0=2
+BinaryOp         p2o.Div.29               2 1 p2o.Mul.63 p2o.helper.constant.1_splitncnn_64 hardswish_29.tmp_0 0=3
+Split            splitncnn_36             1 3 hardswish_29.tmp_0 hardswish_29.tmp_0_splitncnn_0 hardswish_29.tmp_0_splitncnn_1 hardswish_29.tmp_0_splitncnn_2
+Interp           p2o.Resize.0             1 1 hardswish_29.tmp_0_splitncnn_2 nearest_interp_v2_0.tmp_0 0=1 1=2.000000e+00 2=2.000000e+00 3=0 4=0 6=0
+Concat           p2o.Concat.0             2 1 nearest_interp_v2_0.tmp_0 hardswish_28.tmp_0 p2o.Concat.1 0=0
+ConvolutionDepthWise p2o.Conv.34              1 1 p2o.Concat.1 depthwise_conv2d_13.tmp_0 0=320 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=8000 7=320
+Split            splitncnn_37             1 2 depthwise_conv2d_13.tmp_0 depthwise_conv2d_13.tmp_0_splitncnn_0 depthwise_conv2d_13.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.130              2 1 depthwise_conv2d_13.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_63 p2o.Add.131 0=0
+Clip             p2o.Clip.60              1 1 p2o.Add.131 p2o.Clip.61 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.64               2 1 depthwise_conv2d_13.tmp_0_splitncnn_0 p2o.Clip.61 p2o.Mul.65 0=2
+BinaryOp         p2o.Div.30               2 1 p2o.Mul.65 p2o.helper.constant.1_splitncnn_63 hardswish_30.tmp_0 0=3
+Convolution      p2o.Conv.35              1 1 hardswish_30.tmp_0 conv2d_21.tmp_0 0=320 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=102400
+Split            splitncnn_38             1 2 conv2d_21.tmp_0 conv2d_21.tmp_0_splitncnn_0 conv2d_21.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.134              2 1 conv2d_21.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_62 p2o.Add.135 0=0
+Clip             p2o.Clip.62              1 1 p2o.Add.135 p2o.Clip.63 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.66               2 1 conv2d_21.tmp_0_splitncnn_0 p2o.Clip.63 p2o.Mul.67 0=2
+BinaryOp         p2o.Div.31               2 1 p2o.Mul.67 p2o.helper.constant.1_splitncnn_62 hardswish_31.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.36              1 1 hardswish_31.tmp_0 depthwise_conv2d_14.tmp_0 0=320 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=8000 7=320
+Split            splitncnn_39             1 2 depthwise_conv2d_14.tmp_0 depthwise_conv2d_14.tmp_0_splitncnn_0 depthwise_conv2d_14.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.138              2 1 depthwise_conv2d_14.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_61 p2o.Add.139 0=0
+Clip             p2o.Clip.64              1 1 p2o.Add.139 p2o.Clip.65 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.68               2 1 depthwise_conv2d_14.tmp_0_splitncnn_0 p2o.Clip.65 p2o.Mul.69 0=2
+BinaryOp         p2o.Div.32               2 1 p2o.Mul.69 p2o.helper.constant.1_splitncnn_61 hardswish_32.tmp_0 0=3
+Convolution      p2o.Conv.37              1 1 hardswish_32.tmp_0 conv2d_22.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=51200
+Split            splitncnn_40             1 2 conv2d_22.tmp_0 conv2d_22.tmp_0_splitncnn_0 conv2d_22.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.142              2 1 conv2d_22.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_60 p2o.Add.143 0=0
+Clip             p2o.Clip.66              1 1 p2o.Add.143 p2o.Clip.67 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.70               2 1 conv2d_22.tmp_0_splitncnn_0 p2o.Clip.67 p2o.Mul.71 0=2
+BinaryOp         p2o.Div.33               2 1 p2o.Mul.71 p2o.helper.constant.1_splitncnn_60 hardswish_33.tmp_0 0=3
+Split            splitncnn_41             1 2 hardswish_33.tmp_0 hardswish_33.tmp_0_splitncnn_0 hardswish_33.tmp_0_splitncnn_1
+Interp           p2o.Resize.1             1 1 hardswish_33.tmp_0_splitncnn_1 nearest_interp_v2_1.tmp_0 0=1 1=2.000000e+00 2=2.000000e+00 3=0 4=0 6=0
+Concat           p2o.Concat.2             2 1 nearest_interp_v2_1.tmp_0 hardswish_27.tmp_0 p2o.Concat.3 0=0
+ConvolutionDepthWise p2o.Conv.38              1 1 p2o.Concat.3 depthwise_conv2d_15.tmp_0 0=320 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=8000 7=320
+Split            splitncnn_42             1 2 depthwise_conv2d_15.tmp_0 depthwise_conv2d_15.tmp_0_splitncnn_0 depthwise_conv2d_15.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.146              2 1 depthwise_conv2d_15.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_59 p2o.Add.147 0=0
+Clip             p2o.Clip.68              1 1 p2o.Add.147 p2o.Clip.69 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.72               2 1 depthwise_conv2d_15.tmp_0_splitncnn_0 p2o.Clip.69 p2o.Mul.73 0=2
+BinaryOp         p2o.Div.34               2 1 p2o.Mul.73 p2o.helper.constant.1_splitncnn_59 hardswish_34.tmp_0 0=3
+Convolution      p2o.Conv.39              1 1 hardswish_34.tmp_0 conv2d_23.tmp_0 0=320 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=102400
+Split            splitncnn_43             1 2 conv2d_23.tmp_0 conv2d_23.tmp_0_splitncnn_0 conv2d_23.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.150              2 1 conv2d_23.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_58 p2o.Add.151 0=0
+Clip             p2o.Clip.70              1 1 p2o.Add.151 p2o.Clip.71 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.74               2 1 conv2d_23.tmp_0_splitncnn_0 p2o.Clip.71 p2o.Mul.75 0=2
+BinaryOp         p2o.Div.35               2 1 p2o.Mul.75 p2o.helper.constant.1_splitncnn_58 hardswish_35.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.40              1 1 hardswish_35.tmp_0 depthwise_conv2d_16.tmp_0 0=320 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=8000 7=320
+Split            splitncnn_44             1 2 depthwise_conv2d_16.tmp_0 depthwise_conv2d_16.tmp_0_splitncnn_0 depthwise_conv2d_16.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.154              2 1 depthwise_conv2d_16.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_57 p2o.Add.155 0=0
+Clip             p2o.Clip.72              1 1 p2o.Add.155 p2o.Clip.73 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.76               2 1 depthwise_conv2d_16.tmp_0_splitncnn_0 p2o.Clip.73 p2o.Mul.77 0=2
+BinaryOp         p2o.Div.36               2 1 p2o.Mul.77 p2o.helper.constant.1_splitncnn_57 hardswish_36.tmp_0 0=3
+Convolution      p2o.Conv.41              1 1 hardswish_36.tmp_0 conv2d_24.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=51200
+Split            splitncnn_45             1 2 conv2d_24.tmp_0 conv2d_24.tmp_0_splitncnn_0 conv2d_24.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.158              2 1 conv2d_24.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_56 p2o.Add.159 0=0
+Clip             p2o.Clip.74              1 1 p2o.Add.159 p2o.Clip.75 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.78               2 1 conv2d_24.tmp_0_splitncnn_0 p2o.Clip.75 p2o.Mul.79 0=2
+BinaryOp         p2o.Div.37               2 1 p2o.Mul.79 p2o.helper.constant.1_splitncnn_56 hardswish_37.tmp_0 0=3
+Split            splitncnn_46             1 2 hardswish_37.tmp_0 hardswish_37.tmp_0_splitncnn_0 hardswish_37.tmp_0_splitncnn_1
+ConvolutionDepthWise p2o.Conv.42              1 1 hardswish_37.tmp_0_splitncnn_1 depthwise_conv2d_17.tmp_0 0=160 1=5 11=5 2=1 12=1 3=2 13=2 4=2 14=2 15=2 16=2 5=1 6=4000 7=160
+Split            splitncnn_47             1 2 depthwise_conv2d_17.tmp_0 depthwise_conv2d_17.tmp_0_splitncnn_0 depthwise_conv2d_17.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.162              2 1 depthwise_conv2d_17.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_55 p2o.Add.163 0=0
+Clip             p2o.Clip.76              1 1 p2o.Add.163 p2o.Clip.77 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.80               2 1 depthwise_conv2d_17.tmp_0_splitncnn_0 p2o.Clip.77 p2o.Mul.81 0=2
+BinaryOp         p2o.Div.38               2 1 p2o.Mul.81 p2o.helper.constant.1_splitncnn_55 hardswish_38.tmp_0 0=3
+Convolution      p2o.Conv.43              1 1 hardswish_38.tmp_0 conv2d_25.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_48             1 2 conv2d_25.tmp_0 conv2d_25.tmp_0_splitncnn_0 conv2d_25.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.166              2 1 conv2d_25.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_54 p2o.Add.167 0=0
+Clip             p2o.Clip.78              1 1 p2o.Add.167 p2o.Clip.79 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.82               2 1 conv2d_25.tmp_0_splitncnn_0 p2o.Clip.79 p2o.Mul.83 0=2
+BinaryOp         p2o.Div.39               2 1 p2o.Mul.83 p2o.helper.constant.1_splitncnn_54 hardswish_39.tmp_0 0=3
+Concat           p2o.Concat.4             2 1 hardswish_39.tmp_0 hardswish_33.tmp_0_splitncnn_0 p2o.Concat.5 0=0
+ConvolutionDepthWise p2o.Conv.44              1 1 p2o.Concat.5 depthwise_conv2d_18.tmp_0 0=320 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=8000 7=320
+Split            splitncnn_49             1 2 depthwise_conv2d_18.tmp_0 depthwise_conv2d_18.tmp_0_splitncnn_0 depthwise_conv2d_18.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.170              2 1 depthwise_conv2d_18.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_53 p2o.Add.171 0=0
+Clip             p2o.Clip.80              1 1 p2o.Add.171 p2o.Clip.81 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.84               2 1 depthwise_conv2d_18.tmp_0_splitncnn_0 p2o.Clip.81 p2o.Mul.85 0=2
+BinaryOp         p2o.Div.40               2 1 p2o.Mul.85 p2o.helper.constant.1_splitncnn_53 hardswish_40.tmp_0 0=3
+Convolution      p2o.Conv.45              1 1 hardswish_40.tmp_0 conv2d_26.tmp_0 0=320 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=102400
+Split            splitncnn_50             1 2 conv2d_26.tmp_0 conv2d_26.tmp_0_splitncnn_0 conv2d_26.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.174              2 1 conv2d_26.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_52 p2o.Add.175 0=0
+Clip             p2o.Clip.82              1 1 p2o.Add.175 p2o.Clip.83 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.86               2 1 conv2d_26.tmp_0_splitncnn_0 p2o.Clip.83 p2o.Mul.87 0=2
+BinaryOp         p2o.Div.41               2 1 p2o.Mul.87 p2o.helper.constant.1_splitncnn_52 hardswish_41.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.46              1 1 hardswish_41.tmp_0 depthwise_conv2d_19.tmp_0 0=320 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=8000 7=320
+Split            splitncnn_51             1 2 depthwise_conv2d_19.tmp_0 depthwise_conv2d_19.tmp_0_splitncnn_0 depthwise_conv2d_19.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.178              2 1 depthwise_conv2d_19.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_51 p2o.Add.179 0=0
+Clip             p2o.Clip.84              1 1 p2o.Add.179 p2o.Clip.85 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.88               2 1 depthwise_conv2d_19.tmp_0_splitncnn_0 p2o.Clip.85 p2o.Mul.89 0=2
+BinaryOp         p2o.Div.42               2 1 p2o.Mul.89 p2o.helper.constant.1_splitncnn_51 hardswish_42.tmp_0 0=3
+Convolution      p2o.Conv.47              1 1 hardswish_42.tmp_0 conv2d_27.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=51200
+Split            splitncnn_52             1 2 conv2d_27.tmp_0 conv2d_27.tmp_0_splitncnn_0 conv2d_27.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.182              2 1 conv2d_27.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_50 p2o.Add.183 0=0
+Clip             p2o.Clip.86              1 1 p2o.Add.183 p2o.Clip.87 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.90               2 1 conv2d_27.tmp_0_splitncnn_0 p2o.Clip.87 p2o.Mul.91 0=2
+BinaryOp         p2o.Div.43               2 1 p2o.Mul.91 p2o.helper.constant.1_splitncnn_50 hardswish_43.tmp_0 0=3
+Split            splitncnn_53             1 2 hardswish_43.tmp_0 hardswish_43.tmp_0_splitncnn_0 hardswish_43.tmp_0_splitncnn_1
+ConvolutionDepthWise p2o.Conv.48              1 1 hardswish_43.tmp_0_splitncnn_1 depthwise_conv2d_20.tmp_0 0=160 1=5 11=5 2=1 12=1 3=2 13=2 4=2 14=2 15=2 16=2 5=1 6=4000 7=160
+Split            splitncnn_54             1 2 depthwise_conv2d_20.tmp_0 depthwise_conv2d_20.tmp_0_splitncnn_0 depthwise_conv2d_20.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.186              2 1 depthwise_conv2d_20.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_49 p2o.Add.187 0=0
+Clip             p2o.Clip.88              1 1 p2o.Add.187 p2o.Clip.89 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.92               2 1 depthwise_conv2d_20.tmp_0_splitncnn_0 p2o.Clip.89 p2o.Mul.93 0=2
+BinaryOp         p2o.Div.44               2 1 p2o.Mul.93 p2o.helper.constant.1_splitncnn_49 hardswish_44.tmp_0 0=3
+Convolution      p2o.Conv.49              1 1 hardswish_44.tmp_0 conv2d_28.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_55             1 2 conv2d_28.tmp_0 conv2d_28.tmp_0_splitncnn_0 conv2d_28.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.190              2 1 conv2d_28.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_48 p2o.Add.191 0=0
+Clip             p2o.Clip.90              1 1 p2o.Add.191 p2o.Clip.91 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.94               2 1 conv2d_28.tmp_0_splitncnn_0 p2o.Clip.91 p2o.Mul.95 0=2
+BinaryOp         p2o.Div.45               2 1 p2o.Mul.95 p2o.helper.constant.1_splitncnn_48 hardswish_45.tmp_0 0=3
+Concat           p2o.Concat.6             2 1 hardswish_45.tmp_0 hardswish_29.tmp_0_splitncnn_1 p2o.Concat.7 0=0
+ConvolutionDepthWise p2o.Conv.50              1 1 p2o.Concat.7 depthwise_conv2d_21.tmp_0 0=320 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=8000 7=320
+Split            splitncnn_56             1 2 depthwise_conv2d_21.tmp_0 depthwise_conv2d_21.tmp_0_splitncnn_0 depthwise_conv2d_21.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.194              2 1 depthwise_conv2d_21.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_47 p2o.Add.195 0=0
+Clip             p2o.Clip.92              1 1 p2o.Add.195 p2o.Clip.93 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.96               2 1 depthwise_conv2d_21.tmp_0_splitncnn_0 p2o.Clip.93 p2o.Mul.97 0=2
+BinaryOp         p2o.Div.46               2 1 p2o.Mul.97 p2o.helper.constant.1_splitncnn_47 hardswish_46.tmp_0 0=3
+Convolution      p2o.Conv.51              1 1 hardswish_46.tmp_0 conv2d_29.tmp_0 0=320 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=102400
+Split            splitncnn_57             1 2 conv2d_29.tmp_0 conv2d_29.tmp_0_splitncnn_0 conv2d_29.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.198              2 1 conv2d_29.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_46 p2o.Add.199 0=0
+Clip             p2o.Clip.94              1 1 p2o.Add.199 p2o.Clip.95 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.98               2 1 conv2d_29.tmp_0_splitncnn_0 p2o.Clip.95 p2o.Mul.99 0=2
+BinaryOp         p2o.Div.47               2 1 p2o.Mul.99 p2o.helper.constant.1_splitncnn_46 hardswish_47.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.52              1 1 hardswish_47.tmp_0 depthwise_conv2d_22.tmp_0 0=320 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=8000 7=320
+Split            splitncnn_58             1 2 depthwise_conv2d_22.tmp_0 depthwise_conv2d_22.tmp_0_splitncnn_0 depthwise_conv2d_22.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.202              2 1 depthwise_conv2d_22.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_45 p2o.Add.203 0=0
+Clip             p2o.Clip.96              1 1 p2o.Add.203 p2o.Clip.97 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.100              2 1 depthwise_conv2d_22.tmp_0_splitncnn_0 p2o.Clip.97 p2o.Mul.101 0=2
+BinaryOp         p2o.Div.48               2 1 p2o.Mul.101 p2o.helper.constant.1_splitncnn_45 hardswish_48.tmp_0 0=3
+Convolution      p2o.Conv.53              1 1 hardswish_48.tmp_0 conv2d_30.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=51200
+Split            splitncnn_59             1 2 conv2d_30.tmp_0 conv2d_30.tmp_0_splitncnn_0 conv2d_30.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.206              2 1 conv2d_30.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_44 p2o.Add.207 0=0
+Clip             p2o.Clip.98              1 1 p2o.Add.207 p2o.Clip.99 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.102              2 1 conv2d_30.tmp_0_splitncnn_0 p2o.Clip.99 p2o.Mul.103 0=2
+BinaryOp         p2o.Div.49               2 1 p2o.Mul.103 p2o.helper.constant.1_splitncnn_44 hardswish_49.tmp_0 0=3
+Split            splitncnn_60             1 2 hardswish_49.tmp_0 hardswish_49.tmp_0_splitncnn_0 hardswish_49.tmp_0_splitncnn_1
+ConvolutionDepthWise p2o.Conv.54              1 1 hardswish_29.tmp_0_splitncnn_0 depthwise_conv2d_23.tmp_0 0=160 1=5 11=5 2=1 12=1 3=2 13=2 4=2 14=2 15=2 16=2 5=1 6=4000 7=160
+Split            splitncnn_61             1 2 depthwise_conv2d_23.tmp_0 depthwise_conv2d_23.tmp_0_splitncnn_0 depthwise_conv2d_23.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.210              2 1 depthwise_conv2d_23.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_43 p2o.Add.211 0=0
+Clip             p2o.Clip.100             1 1 p2o.Add.211 p2o.Clip.101 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.104              2 1 depthwise_conv2d_23.tmp_0_splitncnn_0 p2o.Clip.101 p2o.Mul.105 0=2
+BinaryOp         p2o.Div.50               2 1 p2o.Mul.105 p2o.helper.constant.1_splitncnn_43 hardswish_50.tmp_0 0=3
+Convolution      p2o.Conv.55              1 1 hardswish_50.tmp_0 conv2d_31.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_62             1 2 conv2d_31.tmp_0 conv2d_31.tmp_0_splitncnn_0 conv2d_31.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.214              2 1 conv2d_31.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_42 p2o.Add.215 0=0
+Clip             p2o.Clip.102             1 1 p2o.Add.215 p2o.Clip.103 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.106              2 1 conv2d_31.tmp_0_splitncnn_0 p2o.Clip.103 p2o.Mul.107 0=2
+BinaryOp         p2o.Div.51               2 1 p2o.Mul.107 p2o.helper.constant.1_splitncnn_42 hardswish_51.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.56              1 1 hardswish_49.tmp_0_splitncnn_1 depthwise_conv2d_24.tmp_0 0=160 1=5 11=5 2=1 12=1 3=2 13=2 4=2 14=2 15=2 16=2 5=1 6=4000 7=160
+Split            splitncnn_63             1 2 depthwise_conv2d_24.tmp_0 depthwise_conv2d_24.tmp_0_splitncnn_0 depthwise_conv2d_24.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.218              2 1 depthwise_conv2d_24.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_41 p2o.Add.219 0=0
+Clip             p2o.Clip.104             1 1 p2o.Add.219 p2o.Clip.105 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.108              2 1 depthwise_conv2d_24.tmp_0_splitncnn_0 p2o.Clip.105 p2o.Mul.109 0=2
+BinaryOp         p2o.Div.52               2 1 p2o.Mul.109 p2o.helper.constant.1_splitncnn_41 hardswish_52.tmp_0 0=3
+Convolution      p2o.Conv.57              1 1 hardswish_52.tmp_0 conv2d_32.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_64             1 2 conv2d_32.tmp_0 conv2d_32.tmp_0_splitncnn_0 conv2d_32.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.222              2 1 conv2d_32.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_40 p2o.Add.223 0=0
+Clip             p2o.Clip.106             1 1 p2o.Add.223 p2o.Clip.107 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.110              2 1 conv2d_32.tmp_0_splitncnn_0 p2o.Clip.107 p2o.Mul.111 0=2
+BinaryOp         p2o.Div.53               2 1 p2o.Mul.111 p2o.helper.constant.1_splitncnn_40 hardswish_53.tmp_0 0=3
+BinaryOp         p2o.Add.224              2 1 hardswish_51.tmp_0 hardswish_53.tmp_0 p2o.Add.225 0=0
+ConvolutionDepthWise p2o.Conv.58              1 1 hardswish_37.tmp_0_splitncnn_0 depthwise_conv2d_25.tmp_0 0=160 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=4000 7=160
+Split            splitncnn_65             1 2 depthwise_conv2d_25.tmp_0 depthwise_conv2d_25.tmp_0_splitncnn_0 depthwise_conv2d_25.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.228              2 1 depthwise_conv2d_25.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_39 p2o.Add.229 0=0
+Clip             p2o.Clip.108             1 1 p2o.Add.229 p2o.Clip.109 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.112              2 1 depthwise_conv2d_25.tmp_0_splitncnn_0 p2o.Clip.109 p2o.Mul.113 0=2
+BinaryOp         p2o.Div.54               2 1 p2o.Mul.113 p2o.helper.constant.1_splitncnn_39 hardswish_54.tmp_0 0=3
+Convolution      p2o.Conv.59              1 1 hardswish_54.tmp_0 conv2d_33.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_66             1 2 conv2d_33.tmp_0 conv2d_33.tmp_0_splitncnn_0 conv2d_33.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.232              2 1 conv2d_33.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_38 p2o.Add.233 0=0
+Clip             p2o.Clip.110             1 1 p2o.Add.233 p2o.Clip.111 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.114              2 1 conv2d_33.tmp_0_splitncnn_0 p2o.Clip.111 p2o.Mul.115 0=2
+BinaryOp         p2o.Div.55               2 1 p2o.Mul.115 p2o.helper.constant.1_splitncnn_38 hardswish_55.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.60              1 1 hardswish_55.tmp_0 depthwise_conv2d_26.tmp_0 0=160 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=4000 7=160
+Split            splitncnn_67             1 2 depthwise_conv2d_26.tmp_0 depthwise_conv2d_26.tmp_0_splitncnn_0 depthwise_conv2d_26.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.236              2 1 depthwise_conv2d_26.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_37 p2o.Add.237 0=0
+Clip             p2o.Clip.112             1 1 p2o.Add.237 p2o.Clip.113 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.116              2 1 depthwise_conv2d_26.tmp_0_splitncnn_0 p2o.Clip.113 p2o.Mul.117 0=2
+BinaryOp         p2o.Div.56               2 1 p2o.Mul.117 p2o.helper.constant.1_splitncnn_37 hardswish_56.tmp_0 0=3
+Convolution      p2o.Conv.61              1 1 hardswish_56.tmp_0 conv2d_34.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_68             1 2 conv2d_34.tmp_0 conv2d_34.tmp_0_splitncnn_0 conv2d_34.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.240              2 1 conv2d_34.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_36 p2o.Add.241 0=0
+Clip             p2o.Clip.114             1 1 p2o.Add.241 p2o.Clip.115 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.118              2 1 conv2d_34.tmp_0_splitncnn_0 p2o.Clip.115 p2o.Mul.119 0=2
+BinaryOp         p2o.Div.57               2 1 p2o.Mul.119 p2o.helper.constant.1_splitncnn_36 hardswish_57.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.62              1 1 hardswish_57.tmp_0 depthwise_conv2d_27.tmp_0 0=160 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=4000 7=160
+Split            splitncnn_69             1 2 depthwise_conv2d_27.tmp_0 depthwise_conv2d_27.tmp_0_splitncnn_0 depthwise_conv2d_27.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.244              2 1 depthwise_conv2d_27.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_35 p2o.Add.245 0=0
+Clip             p2o.Clip.116             1 1 p2o.Add.245 p2o.Clip.117 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.120              2 1 depthwise_conv2d_27.tmp_0_splitncnn_0 p2o.Clip.117 p2o.Mul.121 0=2
+BinaryOp         p2o.Div.58               2 1 p2o.Mul.121 p2o.helper.constant.1_splitncnn_35 hardswish_58.tmp_0 0=3
+Convolution      p2o.Conv.63              1 1 hardswish_58.tmp_0 conv2d_35.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_70             1 2 conv2d_35.tmp_0 conv2d_35.tmp_0_splitncnn_0 conv2d_35.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.248              2 1 conv2d_35.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_34 p2o.Add.249 0=0
+Clip             p2o.Clip.118             1 1 p2o.Add.249 p2o.Clip.119 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.122              2 1 conv2d_35.tmp_0_splitncnn_0 p2o.Clip.119 p2o.Mul.123 0=2
+BinaryOp         p2o.Div.59               2 1 p2o.Mul.123 p2o.helper.constant.1_splitncnn_34 hardswish_59.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.64              1 1 hardswish_59.tmp_0 depthwise_conv2d_28.tmp_0 0=160 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=4000 7=160
+Split            splitncnn_71             1 2 depthwise_conv2d_28.tmp_0 depthwise_conv2d_28.tmp_0_splitncnn_0 depthwise_conv2d_28.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.252              2 1 depthwise_conv2d_28.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_33 p2o.Add.253 0=0
+Clip             p2o.Clip.120             1 1 p2o.Add.253 p2o.Clip.121 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.124              2 1 depthwise_conv2d_28.tmp_0_splitncnn_0 p2o.Clip.121 p2o.Mul.125 0=2
+BinaryOp         p2o.Div.60               2 1 p2o.Mul.125 p2o.helper.constant.1_splitncnn_33 hardswish_60.tmp_0 0=3
+Convolution      p2o.Conv.65              1 1 hardswish_60.tmp_0 conv2d_36.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_72             1 2 conv2d_36.tmp_0 conv2d_36.tmp_0_splitncnn_0 conv2d_36.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.256              2 1 conv2d_36.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_32 p2o.Add.257 0=0
+Clip             p2o.Clip.122             1 1 p2o.Add.257 p2o.Clip.123 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.126              2 1 conv2d_36.tmp_0_splitncnn_0 p2o.Clip.123 p2o.Mul.127 0=2
+BinaryOp         p2o.Div.61               2 1 p2o.Mul.127 p2o.helper.constant.1_splitncnn_32 hardswish_61.tmp_0 0=3
+Split            splitncnn_73             1 3 hardswish_61.tmp_0 hardswish_61.tmp_0_splitncnn_0 hardswish_61.tmp_0_splitncnn_1 hardswish_61.tmp_0_splitncnn_2
+Pooling          p2o.GlobalAveragePool.4  1 1 hardswish_61.tmp_0_splitncnn_2 p2o.GlobalAveragePool.5 0=1 4=1
+Convolution      p2o.Conv.66              1 1 p2o.GlobalAveragePool.5 conv2d_37.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Sigmoid          p2o.Sigmoid.0            1 1 conv2d_37.tmp_0 sigmoid_0.tmp_0
+BinaryOp         p2o.Mul.128              2 1 hardswish_61.tmp_0_splitncnn_1 sigmoid_0.tmp_0 p2o.Mul.129 0=2
+Convolution      p2o.Conv.67              1 1 p2o.Mul.129 conv2d_38.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_74             1 2 conv2d_38.tmp_0 conv2d_38.tmp_0_splitncnn_0 conv2d_38.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.262              2 1 conv2d_38.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_31 p2o.Add.263 0=0
+Clip             p2o.Clip.124             1 1 p2o.Add.263 p2o.Clip.125 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.130              2 1 conv2d_38.tmp_0_splitncnn_0 p2o.Clip.125 p2o.Mul.131 0=2
+BinaryOp         p2o.Div.62               2 1 p2o.Mul.131 p2o.helper.constant.1_splitncnn_31 hardswish_62.tmp_0 0=3
+Split            splitncnn_75             1 2 hardswish_62.tmp_0 hardswish_62.tmp_0_splitncnn_0 hardswish_62.tmp_0_splitncnn_1
+Convolution      p2o.Conv.68              1 1 hardswish_62.tmp_0_splitncnn_1 conv2d_39.tmp_0 0=1 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=160
+Convolution      p2o.Conv.69              1 1 hardswish_62.tmp_0_splitncnn_0 conv2d_40.tmp_0 0=32 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=5120
+Convolution      p2o.Conv.70              1 1 hardswish_61.tmp_0_splitncnn_0 conv2d_41.tmp_0 0=1 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=4000
+Split            splitncnn_76             1 2 conv2d_41.tmp_0 conv2d_41.tmp_0_splitncnn_0 conv2d_41.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.270              2 1 conv2d_41.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_30 p2o.Add.271 0=0
+Clip             p2o.Clip.126             1 1 p2o.Add.271 p2o.Clip.127 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.132              2 1 conv2d_41.tmp_0_splitncnn_0 p2o.Clip.127 p2o.Mul.133 0=2
+BinaryOp         p2o.Div.63               2 1 p2o.Mul.133 p2o.helper.constant.1_splitncnn_30 hardswish_63.tmp_0 0=3
+Convolution      p2o.Conv.71              1 1 hardswish_63.tmp_0 conv2d_42.tmp_0 0=1 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=1
+Sigmoid          p2o.Sigmoid.1            1 1 conv2d_42.tmp_0 sigmoid_1.tmp_0
+Sigmoid          p2o.Sigmoid.2            1 1 conv2d_39.tmp_0 sigmoid_2.tmp_0
+BinaryOp         p2o.Mul.134              2 1 sigmoid_2.tmp_0 sigmoid_1.tmp_0 p2o.Mul.135 0=2
+UnaryOp          p2o.Sqrt.0               1 1 p2o.Mul.135 sqrt_0.tmp_0 0=5
+Reshape          p2o.Reshape.72           1 1 sqrt_0.tmp_0 reshape2_72.tmp_0 0=-1 1=1
+Permute          p2o.Transpose.0          1 1 reshape2_72.tmp_0 save_infer_model/scale_0.tmp_0 0=1
+Reshape          p2o.Reshape.73           1 1 conv2d_40.tmp_0 reshape2_73.tmp_0 0=-1 1=32
+Permute          p2o.Transpose.1          1 1 reshape2_73.tmp_0 save_infer_model/scale_4.tmp_0 0=1
+ConvolutionDepthWise p2o.Conv.72              1 1 hardswish_43.tmp_0_splitncnn_0 depthwise_conv2d_29.tmp_0 0=160 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=4000 7=160
+Split            splitncnn_77             1 2 depthwise_conv2d_29.tmp_0 depthwise_conv2d_29.tmp_0_splitncnn_0 depthwise_conv2d_29.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.276              2 1 depthwise_conv2d_29.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_29 p2o.Add.277 0=0
+Clip             p2o.Clip.128             1 1 p2o.Add.277 p2o.Clip.129 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.136              2 1 depthwise_conv2d_29.tmp_0_splitncnn_0 p2o.Clip.129 p2o.Mul.137 0=2
+BinaryOp         p2o.Div.64               2 1 p2o.Mul.137 p2o.helper.constant.1_splitncnn_29 hardswish_64.tmp_0 0=3
+Convolution      p2o.Conv.73              1 1 hardswish_64.tmp_0 conv2d_43.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_78             1 2 conv2d_43.tmp_0 conv2d_43.tmp_0_splitncnn_0 conv2d_43.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.280              2 1 conv2d_43.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_28 p2o.Add.281 0=0
+Clip             p2o.Clip.130             1 1 p2o.Add.281 p2o.Clip.131 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.138              2 1 conv2d_43.tmp_0_splitncnn_0 p2o.Clip.131 p2o.Mul.139 0=2
+BinaryOp         p2o.Div.65               2 1 p2o.Mul.139 p2o.helper.constant.1_splitncnn_28 hardswish_65.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.74              1 1 hardswish_65.tmp_0 depthwise_conv2d_30.tmp_0 0=160 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=4000 7=160
+Split            splitncnn_79             1 2 depthwise_conv2d_30.tmp_0 depthwise_conv2d_30.tmp_0_splitncnn_0 depthwise_conv2d_30.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.284              2 1 depthwise_conv2d_30.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_27 p2o.Add.285 0=0
+Clip             p2o.Clip.132             1 1 p2o.Add.285 p2o.Clip.133 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.140              2 1 depthwise_conv2d_30.tmp_0_splitncnn_0 p2o.Clip.133 p2o.Mul.141 0=2
+BinaryOp         p2o.Div.66               2 1 p2o.Mul.141 p2o.helper.constant.1_splitncnn_27 hardswish_66.tmp_0 0=3
+Convolution      p2o.Conv.75              1 1 hardswish_66.tmp_0 conv2d_44.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_80             1 2 conv2d_44.tmp_0 conv2d_44.tmp_0_splitncnn_0 conv2d_44.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.288              2 1 conv2d_44.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_26 p2o.Add.289 0=0
+Clip             p2o.Clip.134             1 1 p2o.Add.289 p2o.Clip.135 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.142              2 1 conv2d_44.tmp_0_splitncnn_0 p2o.Clip.135 p2o.Mul.143 0=2
+BinaryOp         p2o.Div.67               2 1 p2o.Mul.143 p2o.helper.constant.1_splitncnn_26 hardswish_67.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.76              1 1 hardswish_67.tmp_0 depthwise_conv2d_31.tmp_0 0=160 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=4000 7=160
+Split            splitncnn_81             1 2 depthwise_conv2d_31.tmp_0 depthwise_conv2d_31.tmp_0_splitncnn_0 depthwise_conv2d_31.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.292              2 1 depthwise_conv2d_31.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_25 p2o.Add.293 0=0
+Clip             p2o.Clip.136             1 1 p2o.Add.293 p2o.Clip.137 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.144              2 1 depthwise_conv2d_31.tmp_0_splitncnn_0 p2o.Clip.137 p2o.Mul.145 0=2
+BinaryOp         p2o.Div.68               2 1 p2o.Mul.145 p2o.helper.constant.1_splitncnn_25 hardswish_68.tmp_0 0=3
+Convolution      p2o.Conv.77              1 1 hardswish_68.tmp_0 conv2d_45.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_82             1 2 conv2d_45.tmp_0 conv2d_45.tmp_0_splitncnn_0 conv2d_45.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.296              2 1 conv2d_45.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_24 p2o.Add.297 0=0
+Clip             p2o.Clip.138             1 1 p2o.Add.297 p2o.Clip.139 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.146              2 1 conv2d_45.tmp_0_splitncnn_0 p2o.Clip.139 p2o.Mul.147 0=2
+BinaryOp         p2o.Div.69               2 1 p2o.Mul.147 p2o.helper.constant.1_splitncnn_24 hardswish_69.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.78              1 1 hardswish_69.tmp_0 depthwise_conv2d_32.tmp_0 0=160 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=4000 7=160
+Split            splitncnn_83             1 2 depthwise_conv2d_32.tmp_0 depthwise_conv2d_32.tmp_0_splitncnn_0 depthwise_conv2d_32.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.300              2 1 depthwise_conv2d_32.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_23 p2o.Add.301 0=0
+Clip             p2o.Clip.140             1 1 p2o.Add.301 p2o.Clip.141 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.148              2 1 depthwise_conv2d_32.tmp_0_splitncnn_0 p2o.Clip.141 p2o.Mul.149 0=2
+BinaryOp         p2o.Div.70               2 1 p2o.Mul.149 p2o.helper.constant.1_splitncnn_23 hardswish_70.tmp_0 0=3
+Convolution      p2o.Conv.79              1 1 hardswish_70.tmp_0 conv2d_46.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_84             1 2 conv2d_46.tmp_0 conv2d_46.tmp_0_splitncnn_0 conv2d_46.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.304              2 1 conv2d_46.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_22 p2o.Add.305 0=0
+Clip             p2o.Clip.142             1 1 p2o.Add.305 p2o.Clip.143 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.150              2 1 conv2d_46.tmp_0_splitncnn_0 p2o.Clip.143 p2o.Mul.151 0=2
+BinaryOp         p2o.Div.71               2 1 p2o.Mul.151 p2o.helper.constant.1_splitncnn_22 hardswish_71.tmp_0 0=3
+Split            splitncnn_85             1 3 hardswish_71.tmp_0 hardswish_71.tmp_0_splitncnn_0 hardswish_71.tmp_0_splitncnn_1 hardswish_71.tmp_0_splitncnn_2
+Pooling          p2o.GlobalAveragePool.6  1 1 hardswish_71.tmp_0_splitncnn_2 p2o.GlobalAveragePool.7 0=1 4=1
+Convolution      p2o.Conv.80              1 1 p2o.GlobalAveragePool.7 conv2d_47.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Sigmoid          p2o.Sigmoid.3            1 1 conv2d_47.tmp_0 sigmoid_3.tmp_0
+BinaryOp         p2o.Mul.152              2 1 hardswish_71.tmp_0_splitncnn_1 sigmoid_3.tmp_0 p2o.Mul.153 0=2
+Convolution      p2o.Conv.81              1 1 p2o.Mul.153 conv2d_48.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_86             1 2 conv2d_48.tmp_0 conv2d_48.tmp_0_splitncnn_0 conv2d_48.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.310              2 1 conv2d_48.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_21 p2o.Add.311 0=0
+Clip             p2o.Clip.144             1 1 p2o.Add.311 p2o.Clip.145 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.154              2 1 conv2d_48.tmp_0_splitncnn_0 p2o.Clip.145 p2o.Mul.155 0=2
+BinaryOp         p2o.Div.72               2 1 p2o.Mul.155 p2o.helper.constant.1_splitncnn_21 hardswish_72.tmp_0 0=3
+Split            splitncnn_87             1 2 hardswish_72.tmp_0 hardswish_72.tmp_0_splitncnn_0 hardswish_72.tmp_0_splitncnn_1
+Convolution      p2o.Conv.82              1 1 hardswish_72.tmp_0_splitncnn_1 conv2d_49.tmp_0 0=1 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=160
+Convolution      p2o.Conv.83              1 1 hardswish_72.tmp_0_splitncnn_0 conv2d_50.tmp_0 0=32 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=5120
+Convolution      p2o.Conv.84              1 1 hardswish_71.tmp_0_splitncnn_0 conv2d_51.tmp_0 0=1 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=4000
+Split            splitncnn_88             1 2 conv2d_51.tmp_0 conv2d_51.tmp_0_splitncnn_0 conv2d_51.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.318              2 1 conv2d_51.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_20 p2o.Add.319 0=0
+Clip             p2o.Clip.146             1 1 p2o.Add.319 p2o.Clip.147 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.156              2 1 conv2d_51.tmp_0_splitncnn_0 p2o.Clip.147 p2o.Mul.157 0=2
+BinaryOp         p2o.Div.73               2 1 p2o.Mul.157 p2o.helper.constant.1_splitncnn_20 hardswish_73.tmp_0 0=3
+Convolution      p2o.Conv.85              1 1 hardswish_73.tmp_0 conv2d_52.tmp_0 0=1 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=1
+Sigmoid          p2o.Sigmoid.4            1 1 conv2d_52.tmp_0 sigmoid_4.tmp_0
+Sigmoid          p2o.Sigmoid.5            1 1 conv2d_49.tmp_0 sigmoid_5.tmp_0
+BinaryOp         p2o.Mul.158              2 1 sigmoid_5.tmp_0 sigmoid_4.tmp_0 p2o.Mul.159 0=2
+UnaryOp          p2o.Sqrt.1               1 1 p2o.Mul.159 sqrt_1.tmp_0 0=5
+Reshape          p2o.Reshape.88           1 1 sqrt_1.tmp_0 reshape2_88.tmp_0 0=-1 1=1
+Permute          p2o.Transpose.2          1 1 reshape2_88.tmp_0 save_infer_model/scale_1.tmp_0 0=1
+Reshape          p2o.Reshape.89           1 1 conv2d_50.tmp_0 reshape2_89.tmp_0 0=-1 1=32
+Permute          p2o.Transpose.3          1 1 reshape2_89.tmp_0 save_infer_model/scale_5.tmp_0 0=1
+ConvolutionDepthWise p2o.Conv.86              1 1 hardswish_49.tmp_0_splitncnn_0 depthwise_conv2d_33.tmp_0 0=160 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=4000 7=160
+Split            splitncnn_89             1 2 depthwise_conv2d_33.tmp_0 depthwise_conv2d_33.tmp_0_splitncnn_0 depthwise_conv2d_33.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.324              2 1 depthwise_conv2d_33.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_19 p2o.Add.325 0=0
+Clip             p2o.Clip.148             1 1 p2o.Add.325 p2o.Clip.149 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.160              2 1 depthwise_conv2d_33.tmp_0_splitncnn_0 p2o.Clip.149 p2o.Mul.161 0=2
+BinaryOp         p2o.Div.74               2 1 p2o.Mul.161 p2o.helper.constant.1_splitncnn_19 hardswish_74.tmp_0 0=3
+Convolution      p2o.Conv.87              1 1 hardswish_74.tmp_0 conv2d_53.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_90             1 2 conv2d_53.tmp_0 conv2d_53.tmp_0_splitncnn_0 conv2d_53.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.328              2 1 conv2d_53.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_18 p2o.Add.329 0=0
+Clip             p2o.Clip.150             1 1 p2o.Add.329 p2o.Clip.151 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.162              2 1 conv2d_53.tmp_0_splitncnn_0 p2o.Clip.151 p2o.Mul.163 0=2
+BinaryOp         p2o.Div.75               2 1 p2o.Mul.163 p2o.helper.constant.1_splitncnn_18 hardswish_75.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.88              1 1 hardswish_75.tmp_0 depthwise_conv2d_34.tmp_0 0=160 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=4000 7=160
+Split            splitncnn_91             1 2 depthwise_conv2d_34.tmp_0 depthwise_conv2d_34.tmp_0_splitncnn_0 depthwise_conv2d_34.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.332              2 1 depthwise_conv2d_34.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_17 p2o.Add.333 0=0
+Clip             p2o.Clip.152             1 1 p2o.Add.333 p2o.Clip.153 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.164              2 1 depthwise_conv2d_34.tmp_0_splitncnn_0 p2o.Clip.153 p2o.Mul.165 0=2
+BinaryOp         p2o.Div.76               2 1 p2o.Mul.165 p2o.helper.constant.1_splitncnn_17 hardswish_76.tmp_0 0=3
+Convolution      p2o.Conv.89              1 1 hardswish_76.tmp_0 conv2d_54.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_92             1 2 conv2d_54.tmp_0 conv2d_54.tmp_0_splitncnn_0 conv2d_54.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.336              2 1 conv2d_54.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_16 p2o.Add.337 0=0
+Clip             p2o.Clip.154             1 1 p2o.Add.337 p2o.Clip.155 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.166              2 1 conv2d_54.tmp_0_splitncnn_0 p2o.Clip.155 p2o.Mul.167 0=2
+BinaryOp         p2o.Div.77               2 1 p2o.Mul.167 p2o.helper.constant.1_splitncnn_16 hardswish_77.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.90              1 1 hardswish_77.tmp_0 depthwise_conv2d_35.tmp_0 0=160 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=4000 7=160
+Split            splitncnn_93             1 2 depthwise_conv2d_35.tmp_0 depthwise_conv2d_35.tmp_0_splitncnn_0 depthwise_conv2d_35.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.340              2 1 depthwise_conv2d_35.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_15 p2o.Add.341 0=0
+Clip             p2o.Clip.156             1 1 p2o.Add.341 p2o.Clip.157 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.168              2 1 depthwise_conv2d_35.tmp_0_splitncnn_0 p2o.Clip.157 p2o.Mul.169 0=2
+BinaryOp         p2o.Div.78               2 1 p2o.Mul.169 p2o.helper.constant.1_splitncnn_15 hardswish_78.tmp_0 0=3
+Convolution      p2o.Conv.91              1 1 hardswish_78.tmp_0 conv2d_55.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_94             1 2 conv2d_55.tmp_0 conv2d_55.tmp_0_splitncnn_0 conv2d_55.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.344              2 1 conv2d_55.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_14 p2o.Add.345 0=0
+Clip             p2o.Clip.158             1 1 p2o.Add.345 p2o.Clip.159 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.170              2 1 conv2d_55.tmp_0_splitncnn_0 p2o.Clip.159 p2o.Mul.171 0=2
+BinaryOp         p2o.Div.79               2 1 p2o.Mul.171 p2o.helper.constant.1_splitncnn_14 hardswish_79.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.92              1 1 hardswish_79.tmp_0 depthwise_conv2d_36.tmp_0 0=160 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=4000 7=160
+Split            splitncnn_95             1 2 depthwise_conv2d_36.tmp_0 depthwise_conv2d_36.tmp_0_splitncnn_0 depthwise_conv2d_36.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.348              2 1 depthwise_conv2d_36.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_13 p2o.Add.349 0=0
+Clip             p2o.Clip.160             1 1 p2o.Add.349 p2o.Clip.161 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.172              2 1 depthwise_conv2d_36.tmp_0_splitncnn_0 p2o.Clip.161 p2o.Mul.173 0=2
+BinaryOp         p2o.Div.80               2 1 p2o.Mul.173 p2o.helper.constant.1_splitncnn_13 hardswish_80.tmp_0 0=3
+Convolution      p2o.Conv.93              1 1 hardswish_80.tmp_0 conv2d_56.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_96             1 2 conv2d_56.tmp_0 conv2d_56.tmp_0_splitncnn_0 conv2d_56.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.352              2 1 conv2d_56.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_12 p2o.Add.353 0=0
+Clip             p2o.Clip.162             1 1 p2o.Add.353 p2o.Clip.163 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.174              2 1 conv2d_56.tmp_0_splitncnn_0 p2o.Clip.163 p2o.Mul.175 0=2
+BinaryOp         p2o.Div.81               2 1 p2o.Mul.175 p2o.helper.constant.1_splitncnn_12 hardswish_81.tmp_0 0=3
+Split            splitncnn_97             1 3 hardswish_81.tmp_0 hardswish_81.tmp_0_splitncnn_0 hardswish_81.tmp_0_splitncnn_1 hardswish_81.tmp_0_splitncnn_2
+Pooling          p2o.GlobalAveragePool.8  1 1 hardswish_81.tmp_0_splitncnn_2 p2o.GlobalAveragePool.9 0=1 4=1
+Convolution      p2o.Conv.94              1 1 p2o.GlobalAveragePool.9 conv2d_57.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Sigmoid          p2o.Sigmoid.6            1 1 conv2d_57.tmp_0 sigmoid_6.tmp_0
+BinaryOp         p2o.Mul.176              2 1 hardswish_81.tmp_0_splitncnn_1 sigmoid_6.tmp_0 p2o.Mul.177 0=2
+Convolution      p2o.Conv.95              1 1 p2o.Mul.177 conv2d_58.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_98             1 2 conv2d_58.tmp_0 conv2d_58.tmp_0_splitncnn_0 conv2d_58.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.358              2 1 conv2d_58.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_11 p2o.Add.359 0=0
+Clip             p2o.Clip.164             1 1 p2o.Add.359 p2o.Clip.165 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.178              2 1 conv2d_58.tmp_0_splitncnn_0 p2o.Clip.165 p2o.Mul.179 0=2
+BinaryOp         p2o.Div.82               2 1 p2o.Mul.179 p2o.helper.constant.1_splitncnn_11 hardswish_82.tmp_0 0=3
+Split            splitncnn_99             1 2 hardswish_82.tmp_0 hardswish_82.tmp_0_splitncnn_0 hardswish_82.tmp_0_splitncnn_1
+Convolution      p2o.Conv.96              1 1 hardswish_82.tmp_0_splitncnn_1 conv2d_59.tmp_0 0=1 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=160
+Convolution      p2o.Conv.97              1 1 hardswish_82.tmp_0_splitncnn_0 conv2d_60.tmp_0 0=32 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=5120
+Convolution      p2o.Conv.98              1 1 hardswish_81.tmp_0_splitncnn_0 conv2d_61.tmp_0 0=1 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=4000
+Split            splitncnn_100            1 2 conv2d_61.tmp_0 conv2d_61.tmp_0_splitncnn_0 conv2d_61.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.366              2 1 conv2d_61.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_10 p2o.Add.367 0=0
+Clip             p2o.Clip.166             1 1 p2o.Add.367 p2o.Clip.167 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.180              2 1 conv2d_61.tmp_0_splitncnn_0 p2o.Clip.167 p2o.Mul.181 0=2
+BinaryOp         p2o.Div.83               2 1 p2o.Mul.181 p2o.helper.constant.1_splitncnn_10 hardswish_83.tmp_0 0=3
+Convolution      p2o.Conv.99              1 1 hardswish_83.tmp_0 conv2d_62.tmp_0 0=1 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=1
+Sigmoid          p2o.Sigmoid.7            1 1 conv2d_62.tmp_0 sigmoid_7.tmp_0
+Sigmoid          p2o.Sigmoid.8            1 1 conv2d_59.tmp_0 sigmoid_8.tmp_0
+BinaryOp         p2o.Mul.182              2 1 sigmoid_8.tmp_0 sigmoid_7.tmp_0 p2o.Mul.183 0=2
+UnaryOp          p2o.Sqrt.2               1 1 p2o.Mul.183 sqrt_2.tmp_0 0=5
+Reshape          p2o.Reshape.104          1 1 sqrt_2.tmp_0 reshape2_104.tmp_0 0=-1 1=1
+Permute          p2o.Transpose.4          1 1 reshape2_104.tmp_0 save_infer_model/scale_2.tmp_0 0=1
+Reshape          p2o.Reshape.105          1 1 conv2d_60.tmp_0 reshape2_105.tmp_0 0=-1 1=32
+Permute          p2o.Transpose.5          1 1 reshape2_105.tmp_0 save_infer_model/scale_6.tmp_0 0=1
+ConvolutionDepthWise p2o.Conv.100             1 1 p2o.Add.225 depthwise_conv2d_37.tmp_0 0=160 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=4000 7=160
+Split            splitncnn_101            1 2 depthwise_conv2d_37.tmp_0 depthwise_conv2d_37.tmp_0_splitncnn_0 depthwise_conv2d_37.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.372              2 1 depthwise_conv2d_37.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_9 p2o.Add.373 0=0
+Clip             p2o.Clip.168             1 1 p2o.Add.373 p2o.Clip.169 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.184              2 1 depthwise_conv2d_37.tmp_0_splitncnn_0 p2o.Clip.169 p2o.Mul.185 0=2
+BinaryOp         p2o.Div.84               2 1 p2o.Mul.185 p2o.helper.constant.1_splitncnn_9 hardswish_84.tmp_0 0=3
+Convolution      p2o.Conv.101             1 1 hardswish_84.tmp_0 conv2d_63.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_102            1 2 conv2d_63.tmp_0 conv2d_63.tmp_0_splitncnn_0 conv2d_63.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.376              2 1 conv2d_63.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_8 p2o.Add.377 0=0
+Clip             p2o.Clip.170             1 1 p2o.Add.377 p2o.Clip.171 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.186              2 1 conv2d_63.tmp_0_splitncnn_0 p2o.Clip.171 p2o.Mul.187 0=2
+BinaryOp         p2o.Div.85               2 1 p2o.Mul.187 p2o.helper.constant.1_splitncnn_8 hardswish_85.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.102             1 1 hardswish_85.tmp_0 depthwise_conv2d_38.tmp_0 0=160 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=4000 7=160
+Split            splitncnn_103            1 2 depthwise_conv2d_38.tmp_0 depthwise_conv2d_38.tmp_0_splitncnn_0 depthwise_conv2d_38.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.380              2 1 depthwise_conv2d_38.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_7 p2o.Add.381 0=0
+Clip             p2o.Clip.172             1 1 p2o.Add.381 p2o.Clip.173 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.188              2 1 depthwise_conv2d_38.tmp_0_splitncnn_0 p2o.Clip.173 p2o.Mul.189 0=2
+BinaryOp         p2o.Div.86               2 1 p2o.Mul.189 p2o.helper.constant.1_splitncnn_7 hardswish_86.tmp_0 0=3
+Convolution      p2o.Conv.103             1 1 hardswish_86.tmp_0 conv2d_64.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_104            1 2 conv2d_64.tmp_0 conv2d_64.tmp_0_splitncnn_0 conv2d_64.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.384              2 1 conv2d_64.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_6 p2o.Add.385 0=0
+Clip             p2o.Clip.174             1 1 p2o.Add.385 p2o.Clip.175 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.190              2 1 conv2d_64.tmp_0_splitncnn_0 p2o.Clip.175 p2o.Mul.191 0=2
+BinaryOp         p2o.Div.87               2 1 p2o.Mul.191 p2o.helper.constant.1_splitncnn_6 hardswish_87.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.104             1 1 hardswish_87.tmp_0 depthwise_conv2d_39.tmp_0 0=160 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=4000 7=160
+Split            splitncnn_105            1 2 depthwise_conv2d_39.tmp_0 depthwise_conv2d_39.tmp_0_splitncnn_0 depthwise_conv2d_39.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.388              2 1 depthwise_conv2d_39.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_5 p2o.Add.389 0=0
+Clip             p2o.Clip.176             1 1 p2o.Add.389 p2o.Clip.177 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.192              2 1 depthwise_conv2d_39.tmp_0_splitncnn_0 p2o.Clip.177 p2o.Mul.193 0=2
+BinaryOp         p2o.Div.88               2 1 p2o.Mul.193 p2o.helper.constant.1_splitncnn_5 hardswish_88.tmp_0 0=3
+Convolution      p2o.Conv.105             1 1 hardswish_88.tmp_0 conv2d_65.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_106            1 2 conv2d_65.tmp_0 conv2d_65.tmp_0_splitncnn_0 conv2d_65.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.392              2 1 conv2d_65.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_4 p2o.Add.393 0=0
+Clip             p2o.Clip.178             1 1 p2o.Add.393 p2o.Clip.179 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.194              2 1 conv2d_65.tmp_0_splitncnn_0 p2o.Clip.179 p2o.Mul.195 0=2
+BinaryOp         p2o.Div.89               2 1 p2o.Mul.195 p2o.helper.constant.1_splitncnn_4 hardswish_89.tmp_0 0=3
+ConvolutionDepthWise p2o.Conv.106             1 1 hardswish_89.tmp_0 depthwise_conv2d_40.tmp_0 0=160 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=4000 7=160
+Split            splitncnn_107            1 2 depthwise_conv2d_40.tmp_0 depthwise_conv2d_40.tmp_0_splitncnn_0 depthwise_conv2d_40.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.396              2 1 depthwise_conv2d_40.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_3 p2o.Add.397 0=0
+Clip             p2o.Clip.180             1 1 p2o.Add.397 p2o.Clip.181 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.196              2 1 depthwise_conv2d_40.tmp_0_splitncnn_0 p2o.Clip.181 p2o.Mul.197 0=2
+BinaryOp         p2o.Div.90               2 1 p2o.Mul.197 p2o.helper.constant.1_splitncnn_3 hardswish_90.tmp_0 0=3
+Convolution      p2o.Conv.107             1 1 hardswish_90.tmp_0 conv2d_66.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_108            1 2 conv2d_66.tmp_0 conv2d_66.tmp_0_splitncnn_0 conv2d_66.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.400              2 1 conv2d_66.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_2 p2o.Add.401 0=0
+Clip             p2o.Clip.182             1 1 p2o.Add.401 p2o.Clip.183 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.198              2 1 conv2d_66.tmp_0_splitncnn_0 p2o.Clip.183 p2o.Mul.199 0=2
+BinaryOp         p2o.Div.91               2 1 p2o.Mul.199 p2o.helper.constant.1_splitncnn_2 hardswish_91.tmp_0 0=3
+Split            splitncnn_109            1 3 hardswish_91.tmp_0 hardswish_91.tmp_0_splitncnn_0 hardswish_91.tmp_0_splitncnn_1 hardswish_91.tmp_0_splitncnn_2
+Pooling          p2o.GlobalAveragePool.10 1 1 hardswish_91.tmp_0_splitncnn_2 p2o.GlobalAveragePool.11 0=1 4=1
+Convolution      p2o.Conv.108             1 1 p2o.GlobalAveragePool.11 conv2d_67.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Sigmoid          p2o.Sigmoid.9            1 1 conv2d_67.tmp_0 sigmoid_9.tmp_0
+BinaryOp         p2o.Mul.200              2 1 hardswish_91.tmp_0_splitncnn_1 sigmoid_9.tmp_0 p2o.Mul.201 0=2
+Convolution      p2o.Conv.109             1 1 p2o.Mul.201 conv2d_68.tmp_0 0=160 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=25600
+Split            splitncnn_110            1 2 conv2d_68.tmp_0 conv2d_68.tmp_0_splitncnn_0 conv2d_68.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.406              2 1 conv2d_68.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_1 p2o.Add.407 0=0
+Clip             p2o.Clip.184             1 1 p2o.Add.407 p2o.Clip.185 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.202              2 1 conv2d_68.tmp_0_splitncnn_0 p2o.Clip.185 p2o.Mul.203 0=2
+BinaryOp         p2o.Div.92               2 1 p2o.Mul.203 p2o.helper.constant.1_splitncnn_1 hardswish_92.tmp_0 0=3
+Split            splitncnn_111            1 2 hardswish_92.tmp_0 hardswish_92.tmp_0_splitncnn_0 hardswish_92.tmp_0_splitncnn_1
+Convolution      p2o.Conv.110             1 1 hardswish_92.tmp_0_splitncnn_1 conv2d_69.tmp_0 0=1 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=160
+Convolution      p2o.Conv.111             1 1 hardswish_92.tmp_0_splitncnn_0 conv2d_70.tmp_0 0=32 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=5120
+Convolution      p2o.Conv.112             1 1 hardswish_91.tmp_0_splitncnn_0 conv2d_71.tmp_0 0=1 1=5 11=5 2=1 12=1 3=1 13=1 4=2 14=2 15=2 16=2 5=1 6=4000
+Split            splitncnn_112            1 2 conv2d_71.tmp_0 conv2d_71.tmp_0_splitncnn_0 conv2d_71.tmp_0_splitncnn_1
+BinaryOp         p2o.Add.414              2 1 conv2d_71.tmp_0_splitncnn_1 p2o.helper.constant.2_splitncnn_0 p2o.Add.415 0=0
+Clip             p2o.Clip.186             1 1 p2o.Add.415 p2o.Clip.187 0=0.000000e+00 1=6.000000e+00
+BinaryOp         p2o.Mul.204              2 1 conv2d_71.tmp_0_splitncnn_0 p2o.Clip.187 p2o.Mul.205 0=2
+BinaryOp         p2o.Div.93               2 1 p2o.Mul.205 p2o.helper.constant.1_splitncnn_0 hardswish_93.tmp_0 0=3
+Convolution      p2o.Conv.113             1 1 hardswish_93.tmp_0 conv2d_72.tmp_0 0=1 1=1 11=1 2=1 12=1 3=1 13=1 4=0 14=0 15=0 16=0 5=1 6=1
+Sigmoid          p2o.Sigmoid.10           1 1 conv2d_72.tmp_0 sigmoid_10.tmp_0
+Sigmoid          p2o.Sigmoid.11           1 1 conv2d_69.tmp_0 sigmoid_11.tmp_0
+BinaryOp         p2o.Mul.206              2 1 sigmoid_11.tmp_0 sigmoid_10.tmp_0 p2o.Mul.207 0=2
+UnaryOp          p2o.Sqrt.3               1 1 p2o.Mul.207 sqrt_3.tmp_0 0=5
+Reshape          p2o.Reshape.120          1 1 sqrt_3.tmp_0 reshape2_120.tmp_0 0=-1 1=1
+Permute          p2o.Transpose.6          1 1 reshape2_120.tmp_0 save_infer_model/scale_3.tmp_0 0=1
+Reshape          p2o.Reshape.121          1 1 conv2d_70.tmp_0 reshape2_121.tmp_0 0=-1 1=32
+Permute          p2o.Transpose.7          1 1 reshape2_121.tmp_0 save_infer_model/scale_7.tmp_0 0=1

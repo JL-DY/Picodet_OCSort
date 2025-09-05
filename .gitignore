@@ -1,0 +1,8 @@
+result/
+.vscode/
+test_data/
+ncnn/build
+ncnn/cmakelists
+ncnn/build
+tensorrt/build
+tensorrt/cmakelists
